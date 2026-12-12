@@ -1,0 +1,72 @@
+{
+  "started_at": "2026-12-07T21:47:05.747Z",
+  "planned_rows": 48,
+  "repetitions": 3,
+  "environment": {
+    "os": "Linux",
+    "kernel": "6.6.114.1-microsoft-standard-WSL2",
+    "architecture": "x64",
+    "node": "v26.0.0",
+    "bun": "1.3.11",
+    "device_label": "linux-host-1"
+  },
+  "browser_settings": {
+    "headless": true,
+    "persistent_profile": false,
+    "viewport": {
+      "width": 1280,
+      "height": 720
+    },
+    "locale": "en-US",
+    "timezoneId": "UTC",
+    "colorScheme": "light",
+    "deviceScaleFactor": 1,
+    "launch_arguments": "Playwright defaults, no overrides"
+  },
+  "browser_versions": {
+    "chromium": "159.0.8154.6",
+    "firefox": "159.0"
+  },
+  "origins": {
+    "detect": "http://127.0.0.1:3021",
+    "baseline": "http://127.0.0.1:3022"
+  },
+  "fingerprintjs_version": "5.0.1",
+  "git_head": "55271850bea1950be7aac9686f17c5207c64a647",
+  "git_status": "M README.md\n?? .env.example\n?? .gitignore\n?? bun.lock\n?? docs/\n?? frontend/\n?? package.json\n?? public/\n?? scripts/\n?? src/\n?? tests/\n?? tsconfig.json",
+  "source_sha256": {
+    "package.json": "20a6b8038081a177afcda4bbe3e7b1d50033f16da55da19b725c1c50684add0e",
+    "bun.lock": "9af6f2edeef798e774ac0f83fc365e7686c3ca3ddf8eadadeefabe81ee9f8114",
+    "tsconfig.json": "934a50ef4bf69399e6ffd40151d096e51ee112fff193225b918fb619cc12aac3",
+    "src/app.ts": "fac3dfe9cec7f0f686a5796b8918e79f5981aaee48174b7dab12af9eca4e87e2",
+    "src/config.ts": "96c1ec896016dccf8af04ec706d16b07965a25b266bd523913958d32639b38d4",
+    "src/db.ts": "74727d110f2410d17adcfac2dcac588c3851ed75b3bf0f035b14667919c3756e",
+    "src/security.ts": "60d3797be1d3eda988c2c9466d25ebca731ddc4632a55abd1471b32f8595eb60",
+    "src/server.ts": "1455f371ab4595eb22e698b7f8df7d65e80de676153da39eaa66ff80c87a6d01",
+    "src/views.ts": "44b6f703eb8e8937428a089775cf936f2aef34867c2f9958395478c17b0648b7",
+    "frontend/app.ts": "7336fe9cbe77e8ee69972861371e4f023eb685a1f15bb1d3c72e68a3e2fa0472",
+    "public/app.js": "16519ba26e4098645e5164e9ece5fa4bdb7d1c1861d16ee768e085df5a89a64f",
+    "public/style.css": "1936d24db7c49cead702f6be3d4d9c8ccb1f5d38c44cac031a364b0e00f3548c",
+    "scripts/seed.ts": "5f84ffe65927492013272172011934a6f4e512afae077a38edf85d9d85db31ad",
+    "scripts/run-experiments.mjs": "047702aced2cafe093483c63555f49378453e659f183c48fdc02a5935b679e1d",
+    "docs/experiments.md": "b731bc47eedc4c038176812628cdd08e3e4f9a9a7c1f053e642d0a9b55f78770",
+    "docs/results-template.csv": "1f0a24c92a471a498de8904ac74f3f6fe391b59d7eadc6898610a8073dd4bf09"
+  },
+  "protocol": [
+    "Preselected 3 repetitions; no fingerprint substitution, no Testing-page synthetic actions, no user-agent/canvas spoofing.",
+    "E1: one session per browser, 3 rounds of manual check, refresh, and new tab = 18 repeated observations.",
+    "E3: 3 independent-login pairs, one initial dashboard checkpoint per browser = 6 observations.",
+    "E4: 3 trials per direction per mode; Chromium->Firefox and Firefox->Chromium = 12 reused-session trials, 6 per mode.",
+    "E5: 3 independent same-account session pairs, initial and manual check per browser = 12 observations.",
+    "Only designated rows are analyzed; all other setup/enrollment/checks remain supporting security events.",
+    "Baseline intentionally runs no fingerprint checkpoint. A disabled status records the configured condition, not a received comparison.",
+    "Collection durations are backend-rounded milliseconds reported by actual frontend collection, not page or network latency.",
+    "E1 isolates repeated observations. E3/E5 initial checks follow login collection; all are on one host, not independent devices.",
+    "Fresh isolated contexts per scenario/condition, except E1 repeated observations and E4 intentional cookie transfer."
+  ],
+  "completed_at": "2026-12-07T21:48:07.575Z",
+  "completed_rows": 48,
+  "rows_with_errors": 0,
+  "export_note": "All events through the final measurement are included. Observer logout and final database cleanup occur after export.",
+  "remaining_sessions_revoked": true
+}

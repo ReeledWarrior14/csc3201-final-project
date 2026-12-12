@@ -1,0 +1,9 @@
+node_modules/
+data/
+public/app.js
+public/*.map
+.env
+.env.*
+!.env.example
+*.sqlite*
+experiment-results*

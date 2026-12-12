@@ -1,0 +1,68 @@
+{
+  "run_started_utc": "2026-12-10T21:16:45.083Z",
+  "run_completed_utc": "2026-12-10T21:17:45.484Z",
+  "browsers": {
+    "chromium": "159.0.8154.6",
+    "firefox": "159.0"
+  },
+  "rows": 42,
+  "audit_passed": true,
+  "E2": {
+    "chromium": {
+      "same_session_restarts": 3,
+      "status_counts": {
+        "match": 3
+      },
+      "cookies_retained_unchanged": 3
+    },
+    "firefox": {
+      "same_session_restarts": 3,
+      "status_counts": {
+        "mismatch": 3
+      },
+      "cookies_retained_unchanged": 3
+    }
+  },
+  "E6": {
+    "no_javascript": {
+      "observations": 6,
+      "status_counts": {
+        "not_run": 6
+      },
+      "access_granted": 6
+    },
+    "missing_report": {
+      "observations": 6,
+      "status_counts": {
+        "unavailable": 6
+      },
+      "access_granted": 6
+    },
+    "replayed_enrollment": {
+      "observations": 6,
+      "status_counts": {
+        "match": 6
+      },
+      "access_granted": 6
+    },
+    "actual_browser_control": {
+      "observations": 6,
+      "status_counts": {
+        "mismatch": 6
+      },
+      "access_granted": 6
+    }
+  },
+  "E7": {
+    "baseline": {
+      "revocation_trials": 6,
+      "both_copies_denied": 6,
+      "controller_remained_valid": 6
+    },
+    "detect": {
+      "revocation_trials": 6,
+      "both_copies_denied": 6,
+      "controller_remained_valid": 6
+    }
+  }
+}

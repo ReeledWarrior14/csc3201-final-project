@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "checks": {
+    "planned_rows_complete": true,
+    "no_recorded_errors": true,
+    "scenarios_complete": true,
+    "designated_observations_unique": true,
+    "checkpoint_evidence_complete": true,
+    "event_ids_unique": true,
+    "event_fields_agree": true,
+    "only_actual_browser_reports": true,
+    "comparison_agrees_with_identifiers": true,
+    "normal_dashboard_and_protected_access": true,
+    "navigations_reached_dashboard": true,
+    "baseline_has_no_fingerprint_evidence": true,
+    "baseline_export_has_no_checks_or_fingerprints": true,
+    "reuse_logout_enforced_both_copies": true,
+    "independent_sessions_distinct_and_reciprocally_paired": true,
+    "source_snapshots_match_recorded_hashes": true,
+    "experiment_sessions_revoked": true
+  },
+  "rows": 48,
+  "designated_checkpoint_events": 42,
+  "exported_events": 104,
+  "supporting_events_not_analyzed": 62,
+  "note": "The export ends before observer logout/final cleanup. Supporting events are not extra experimental trials."
+}

@@ -1,0 +1,3 @@
+# Preserve experiment evidence bytes and their recorded SHA-256 hashes.
+experiments/** -text
+experiments/**/*.csv whitespace=cr-at-eol

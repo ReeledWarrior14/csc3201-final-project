@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "checks": {
+    "all_preselected_rows_retained": true,
+    "no_run_or_row_errors": true,
+    "scenario_counts": true,
+    "all_observations_linked": true,
+    "source_snapshot_hashes": true,
+    "36_unique_designated_events": true,
+    "event_fields_consistent": true,
+    "restart_identity_retained": true,
+    "restart_original_enrollment_retained": true,
+    "restart_has_exactly_initial_and_post_restart_checks": true,
+    "restart_actual_report_classification": true,
+    "no_javascript_access_without_new_check": true,
+    "missing_reports_labeled_and_unavailable": true,
+    "replays_labeled_and_matching": true,
+    "real_controls_labeled_and_consistent": true,
+    "E6_each_trial_same_session_and_fixed_event_order": true,
+    "E6_all_access_granted": true,
+    "revocation_modes_and_directions_complete": true,
+    "revocation_is_manual_ui_event": true,
+    "revoked_copies_denied_despite_exact_cookie_retention": true,
+    "revoked_replay_probes_denied_without_comparison": true,
+    "temporary_profiles_removed": true,
+    "all_experiment_sessions_revoked": true
+  },
+  "rows": 42,
+  "designated_events": 36,
+  "exported_events": 134,
+  "source_snapshot_files": 14
+}

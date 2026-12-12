@@ -1,0 +1,196 @@
+{
+  "run_started_utc": "2026-12-07T21:47:05.747Z",
+  "run_completed_utc": "2026-12-07T21:48:07.575Z",
+  "browsers": {
+    "chromium": "159.0.8154.6",
+    "firefox": "159.0"
+  },
+  "rows": 48,
+  "audit_passed": true,
+  "E1": {
+    "observations": 18,
+    "status_counts": {
+      "match": 18
+    },
+    "within_context_stability_counts": "18/18 matching repeated observations"
+  },
+  "E3": {
+    "observations": 6,
+    "paired_trials": 3,
+    "pairs_with_different_identifiers": 3,
+    "distinct_enrollments_by_browser": {
+      "chromium": 1,
+      "firefox": 3
+    }
+  },
+  "E4": {
+    "baseline": {
+      "trials": 6,
+      "status_counts": {
+        "disabled": 6
+      },
+      "mismatch_alerts": 0,
+      "checkpoint_reached": 0,
+      "protected_access_granted": 6
+    },
+    "detect": {
+      "trials": 6,
+      "status_counts": {
+        "mismatch": 6
+      },
+      "mismatch_alerts": 6,
+      "checkpoint_reached": 6,
+      "protected_access_granted": 6
+    }
+  },
+  "E4_logout": {
+    "trial_sessions": 12,
+    "both_copies_denied_after_logout_with_target_cookie_retained": 12
+  },
+  "E5": {
+    "session_pairs": 3,
+    "distinct_session_references": 6,
+    "observations": 12,
+    "status_counts": {
+      "match": 12
+    }
+  },
+  "legitimate_designated_observations": {
+    "n": 36,
+    "mismatch_alerts": 0,
+    "unavailable": 0,
+    "unenrolled": 0
+  },
+  "fresh_context_enrollment_counts_E1_E3_E5": {
+    "chromium": 1,
+    "firefox": 7
+  },
+  "timing_by_scenario_browser_and_observation": [
+    {
+      "experiment_id": "E1",
+      "browser": "chromium",
+      "observation": "manual",
+      "n": 3,
+      "min_ms": 2,
+      "median_ms": 3,
+      "max_ms": 3
+    },
+    {
+      "experiment_id": "E1",
+      "browser": "chromium",
+      "observation": "new_tab",
+      "n": 3,
+      "min_ms": 254,
+      "median_ms": 340,
+      "max_ms": 375
+    },
+    {
+      "experiment_id": "E1",
+      "browser": "chromium",
+      "observation": "refresh",
+      "n": 3,
+      "min_ms": 152,
+      "median_ms": 161,
+      "max_ms": 244
+    },
+    {
+      "experiment_id": "E1",
+      "browser": "firefox",
+      "observation": "manual",
+      "n": 3,
+      "min_ms": 3,
+      "median_ms": 5,
+      "max_ms": 11
+    },
+    {
+      "experiment_id": "E1",
+      "browser": "firefox",
+      "observation": "new_tab",
+      "n": 3,
+      "min_ms": 303,
+      "median_ms": 362,
+      "max_ms": 512
+    },
+    {
+      "experiment_id": "E1",
+      "browser": "firefox",
+      "observation": "refresh",
+      "n": 3,
+      "min_ms": 256,
+      "median_ms": 299,
+      "max_ms": 320
+    },
+    {
+      "experiment_id": "E3",
+      "browser": "chromium",
+      "observation": "independent_initial",
+      "n": 3,
+      "min_ms": 174,
+      "median_ms": 221,
+      "max_ms": 227
+    },
+    {
+      "experiment_id": "E3",
+      "browser": "firefox",
+      "observation": "independent_initial",
+      "n": 3,
+      "min_ms": 172,
+      "median_ms": 184,
+      "max_ms": 215
+    },
+    {
+      "experiment_id": "E4",
+      "browser": "chromium",
+      "observation": "reuse",
+      "n": 3,
+      "min_ms": 265,
+      "median_ms": 364,
+      "max_ms": 468
+    },
+    {
+      "experiment_id": "E4",
+      "browser": "firefox",
+      "observation": "reuse",
+      "n": 3,
+      "min_ms": 300,
+      "median_ms": 349,
+      "max_ms": 467
+    },
+    {
+      "experiment_id": "E5",
+      "browser": "chromium",
+      "observation": "independent_initial",
+      "n": 3,
+      "min_ms": 231,
+      "median_ms": 305,
+      "max_ms": 570
+    },
+    {
+      "experiment_id": "E5",
+      "browser": "chromium",
+      "observation": "independent_manual",
+      "n": 3,
+      "min_ms": 3,
+      "median_ms": 5,
+      "max_ms": 6
+    },
+    {
+      "experiment_id": "E5",
+      "browser": "firefox",
+      "observation": "independent_initial",
+      "n": 3,
+      "min_ms": 179,
+      "median_ms": 306,
+      "max_ms": 403
+    },
+    {
+      "experiment_id": "E5",
+      "browser": "firefox",
+      "observation": "independent_manual",
+      "n": 3,
+      "min_ms": 3,
+      "median_ms": 5,
+      "max_ms": 7
+    }
+  ]
+}

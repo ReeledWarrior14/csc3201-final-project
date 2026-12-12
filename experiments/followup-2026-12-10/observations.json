@@ -1,0 +1,1112 @@
+[
+  {
+    "plan_id": 1,
+    "navigation_http_status": 200,
+    "page_path": "/dashboard",
+    "checkpoint_requests": 1,
+    "checkpoint_http_status": 200,
+    "result": {
+      "status": "match",
+      "enrolled": "98b3e369ae8664619341cdf8513b40d7",
+      "observed": "98b3e369ae8664619341cdf8513b40d7",
+      "checkedAt": 1796937409909,
+      "durationMs": 137,
+      "reason": null,
+      "source": "browser",
+      "eventId": 5
+    },
+    "error": null
+  },
+  {
+    "plan_id": 2,
+    "navigation_http_status": 200,
+    "page_path": "/dashboard",
+    "checkpoint_requests": 1,
+    "checkpoint_http_status": 200,
+    "result": {
+      "status": "match",
+      "enrolled": "98b3e369ae8664619341cdf8513b40d7",
+      "observed": "98b3e369ae8664619341cdf8513b40d7",
+      "checkedAt": 1796937411231,
+      "durationMs": 142,
+      "reason": null,
+      "source": "browser",
+      "eventId": 9
+    },
+    "error": null
+  },
+  {
+    "plan_id": 3,
+    "navigation_http_status": 200,
+    "page_path": "/dashboard",
+    "checkpoint_requests": 1,
+    "checkpoint_http_status": 200,
+    "result": {
+      "status": "match",
+      "enrolled": "98b3e369ae8664619341cdf8513b40d7",
+      "observed": "98b3e369ae8664619341cdf8513b40d7",
+      "checkedAt": 1796937412694,
+      "durationMs": 427,
+      "reason": null,
+      "source": "browser",
+      "eventId": 13
+    },
+    "error": null
+  },
+  {
+    "plan_id": 4,
+    "navigation_http_status": 200,
+    "page_path": "/dashboard",
+    "checkpoint_requests": 1,
+    "checkpoint_http_status": 200,
+    "result": {
+      "status": "mismatch",
+      "enrolled": "d71ddea0f9382009fc37bf5fcbe8a6b6",
+      "observed": "51ce079ec1cb3c0f01f694b12e7e2d10",
+      "checkedAt": 1796937418039,
+      "durationMs": 330,
+      "reason": null,
+      "source": "browser",
+      "eventId": 17
+    },
+    "error": null
+  },
+  {
+    "plan_id": 5,
+    "navigation_http_status": 200,
+    "page_path": "/dashboard",
+    "checkpoint_requests": 1,
+    "checkpoint_http_status": 200,
+    "result": {
+      "status": "mismatch",
+      "enrolled": "584bd7d602a85de2809a2cdcbcfdb7a9",
+      "observed": "6dd848c9ea2489ddbbcc3109918da336",
+      "checkedAt": 1796937423292,
+      "durationMs": 344,
+      "reason": null,
+      "source": "browser",
+      "eventId": 21
+    },
+    "error": null
+  },
+  {
+    "plan_id": 6,
+    "navigation_http_status": 200,
+    "page_path": "/dashboard",
+    "checkpoint_requests": 1,
+    "checkpoint_http_status": 200,
+    "result": {
+      "status": "mismatch",
+      "enrolled": "723c29a996e3ac511c2e73829ee143b4",
+      "observed": "ed573072780622f97f7f1af47323834b",
+      "checkedAt": 1796937428390,
+      "durationMs": 323,
+      "reason": null,
+      "source": "browser",
+      "eventId": 25
+    },
+    "error": null
+  },
+  {
+    "plan_id": 7,
+    "measurement": {
+      "navigation_http_status": 200,
+      "page_path": "/dashboard",
+      "checkpoint_requests": 0,
+      "checkpoint_http_status": null,
+      "result": null,
+      "error": null
+    },
+    "prior_events": [
+      {
+        "id": 28,
+        "session_ref": "d9d2bc88-1724-4a8f-877b-51c127a56b35",
+        "at": 1796937429310,
+        "type": "fingerprint_check",
+        "outcome": "match",
+        "enrolled_fp": "98b3e369ae8664619341cdf8513b40d7",
+        "observed_fp": "98b3e369ae8664619341cdf8513b40d7",
+        "duration_ms": 116,
+        "reason": null,
+        "source": "browser",
+        "mode": "detect"
+      }
+    ],
+    "subsequent_events": [
+      {
+        "id": 28,
+        "session_ref": "d9d2bc88-1724-4a8f-877b-51c127a56b35",
+        "at": 1796937429310,
+        "type": "fingerprint_check",
+        "outcome": "match",
+        "enrolled_fp": "98b3e369ae8664619341cdf8513b40d7",
+        "observed_fp": "98b3e369ae8664619341cdf8513b40d7",
+        "duration_ms": 116,
+        "reason": null,
+        "source": "browser",
+        "mode": "detect"
+      }
+    ],
+    "access": {
+      "status": 200,
+      "ref": "d9d2bc88-1724-4a8f-877b-51c127a56b35"
+    }
+  },
+  {
+    "plan_id": 8,
+    "navigation_http_status": null,
+    "page_path": "/testing",
+    "checkpoint_requests": 1,
+    "checkpoint_http_status": 200,
+    "result": {
+      "status": "unavailable",
+      "enrolled": "98b3e369ae8664619341cdf8513b40d7",
+      "observed": null,
+      "checkedAt": 1796937431084,
+      "durationMs": null,
+      "reason": "missing",
+      "source": "simulated_missing",
+      "eventId": 29
+    },
+    "error": null
+  },
+  {
+    "plan_id": 9,
+    "navigation_http_status": null,
+    "page_path": "/testing",
+    "checkpoint_requests": 1,
+    "checkpoint_http_status": 200,
+    "result": {
+      "status": "match",
+      "enrolled": "98b3e369ae8664619341cdf8513b40d7",
+      "observed": "98b3e369ae8664619341cdf8513b40d7",
+      "checkedAt": 1796937431236,
+      "durationMs": null,
+      "reason": null,
+      "source": "simulated_replay",
+      "eventId": 30
+    },
+    "error": null
+  },
+  {
+    "plan_id": 10,
+    "navigation_http_status": null,
+    "page_path": "/testing",
+    "checkpoint_requests": 1,
+    "checkpoint_http_status": 200,
+    "result": {
+      "status": "mismatch",
+      "enrolled": "98b3e369ae8664619341cdf8513b40d7",
+      "observed": "c669fd06e4b790e2c5980b527206bd9a",
+      "checkedAt": 1796937431693,
+      "durationMs": 328,
+      "reason": null,
+      "source": "browser",
+      "eventId": 31
+    },
+    "error": null
+  },
+  {
+    "plan_id": 11,
+    "measurement": {
+      "navigation_http_status": 200,
+      "page_path": "/dashboard",
+      "checkpoint_requests": 0,
+      "checkpoint_http_status": null,
+      "result": null,
+      "error": null
+    },
+    "prior_events": [
+      {
+        "id": 34,
+        "session_ref": "25387098-3062-4fb9-b8ea-9616972ed606",
+        "at": 1796937432416,
+        "type": "fingerprint_check",
+        "outcome": "match",
+        "enrolled_fp": "98b3e369ae8664619341cdf8513b40d7",
+        "observed_fp": "98b3e369ae8664619341cdf8513b40d7",
+        "duration_ms": 132,
+        "reason": null,
+        "source": "browser",
+        "mode": "detect"
+      }
+    ],
+    "subsequent_events": [
+      {
+        "id": 34,
+        "session_ref": "25387098-3062-4fb9-b8ea-9616972ed606",
+        "at": 1796937432416,
+        "type": "fingerprint_check",
+        "outcome": "match",
+        "enrolled_fp": "98b3e369ae8664619341cdf8513b40d7",
+        "observed_fp": "98b3e369ae8664619341cdf8513b40d7",
+        "duration_ms": 132,
+        "reason": null,
+        "source": "browser",
+        "mode": "detect"
+      }
+    ],
+    "access": {
+      "status": 200,
+      "ref": "25387098-3062-4fb9-b8ea-9616972ed606"
+    }
+  },
+  {
+    "plan_id": 12,
+    "navigation_http_status": null,
+    "page_path": "/testing",
+    "checkpoint_requests": 1,
+    "checkpoint_http_status": 200,
+    "result": {
+      "status": "unavailable",
+      "enrolled": "98b3e369ae8664619341cdf8513b40d7",
+      "observed": null,
+      "checkedAt": 1796937433306,
+      "durationMs": null,
+      "reason": "missing",
+      "source": "simulated_missing",
+      "eventId": 35
+    },
+    "error": null
+  },
+  {
+    "plan_id": 13,
+    "navigation_http_status": null,
+    "page_path": "/testing",
+    "checkpoint_requests": 1,
+    "checkpoint_http_status": 200,
+    "result": {
+      "status": "match",
+      "enrolled": "98b3e369ae8664619341cdf8513b40d7",
+      "observed": "98b3e369ae8664619341cdf8513b40d7",
+      "checkedAt": 1796937433508,
+      "durationMs": null,
+      "reason": null,
+      "source": "simulated_replay",
+      "eventId": 36
+    },
+    "error": null
+  },
+  {
+    "plan_id": 14,
+    "navigation_http_status": null,
+    "page_path": "/testing",
+    "checkpoint_requests": 1,
+    "checkpoint_http_status": 200,
+    "result": {
+      "status": "mismatch",
+      "enrolled": "98b3e369ae8664619341cdf8513b40d7",
+      "observed": "bd4de7aa48185a9c7179fc6c22368a8d",
+      "checkedAt": 1796937433841,
+      "durationMs": 178,
+      "reason": null,
+      "source": "browser",
+      "eventId": 37
+    },
+    "error": null
+  },
+  {
+    "plan_id": 15,
+    "measurement": {
+      "navigation_http_status": 200,
+      "page_path": "/dashboard",
+      "checkpoint_requests": 0,
+      "checkpoint_http_status": null,
+      "result": null,
+      "error": null
+    },
+    "prior_events": [
+      {
+        "id": 40,
+        "session_ref": "51b591ed-07aa-4418-b3e4-821297715e60",
+        "at": 1796937434532,
+        "type": "fingerprint_check",
+        "outcome": "match",
+        "enrolled_fp": "98b3e369ae8664619341cdf8513b40d7",
+        "observed_fp": "98b3e369ae8664619341cdf8513b40d7",
+        "duration_ms": 93,
+        "reason": null,
+        "source": "browser",
+        "mode": "detect"
+      }
+    ],
+    "subsequent_events": [
+      {
+        "id": 40,
+        "session_ref": "51b591ed-07aa-4418-b3e4-821297715e60",
+        "at": 1796937434532,
+        "type": "fingerprint_check",
+        "outcome": "match",
+        "enrolled_fp": "98b3e369ae8664619341cdf8513b40d7",
+        "observed_fp": "98b3e369ae8664619341cdf8513b40d7",
+        "duration_ms": 93,
+        "reason": null,
+        "source": "browser",
+        "mode": "detect"
+      }
+    ],
+    "access": {
+      "status": 200,
+      "ref": "51b591ed-07aa-4418-b3e4-821297715e60"
+    }
+  },
+  {
+    "plan_id": 16,
+    "navigation_http_status": null,
+    "page_path": "/testing",
+    "checkpoint_requests": 1,
+    "checkpoint_http_status": 200,
+    "result": {
+      "status": "unavailable",
+      "enrolled": "98b3e369ae8664619341cdf8513b40d7",
+      "observed": null,
+      "checkedAt": 1796937435386,
+      "durationMs": null,
+      "reason": "missing",
+      "source": "simulated_missing",
+      "eventId": 41
+    },
+    "error": null
+  },
+  {
+    "plan_id": 17,
+    "navigation_http_status": null,
+    "page_path": "/testing",
+    "checkpoint_requests": 1,
+    "checkpoint_http_status": 200,
+    "result": {
+      "status": "match",
+      "enrolled": "98b3e369ae8664619341cdf8513b40d7",
+      "observed": "98b3e369ae8664619341cdf8513b40d7",
+      "checkedAt": 1796937435612,
+      "durationMs": null,
+      "reason": null,
+      "source": "simulated_replay",
+      "eventId": 42
+    },
+    "error": null
+  },
+  {
+    "plan_id": 18,
+    "navigation_http_status": null,
+    "page_path": "/testing",
+    "checkpoint_requests": 1,
+    "checkpoint_http_status": 200,
+    "result": {
+      "status": "mismatch",
+      "enrolled": "98b3e369ae8664619341cdf8513b40d7",
+      "observed": "6d1747c2a707b251faafd9900c0da1b6",
+      "checkedAt": 1796937435871,
+      "durationMs": 133,
+      "reason": null,
+      "source": "browser",
+      "eventId": 43
+    },
+    "error": null
+  },
+  {
+    "plan_id": 19,
+    "measurement": {
+      "navigation_http_status": 200,
+      "page_path": "/dashboard",
+      "checkpoint_requests": 0,
+      "checkpoint_http_status": null,
+      "result": null,
+      "error": null
+    },
+    "prior_events": [
+      {
+        "id": 46,
+        "session_ref": "325d0095-9f73-4ce8-9b69-608c288670bc",
+        "at": 1796937436859,
+        "type": "fingerprint_check",
+        "outcome": "match",
+        "enrolled_fp": "03d34a82e811b2b64c334068c08047ef",
+        "observed_fp": "03d34a82e811b2b64c334068c08047ef",
+        "duration_ms": 112,
+        "reason": null,
+        "source": "browser",
+        "mode": "detect"
+      }
+    ],
+    "subsequent_events": [
+      {
+        "id": 46,
+        "session_ref": "325d0095-9f73-4ce8-9b69-608c288670bc",
+        "at": 1796937436859,
+        "type": "fingerprint_check",
+        "outcome": "match",
+        "enrolled_fp": "03d34a82e811b2b64c334068c08047ef",
+        "observed_fp": "03d34a82e811b2b64c334068c08047ef",
+        "duration_ms": 112,
+        "reason": null,
+        "source": "browser",
+        "mode": "detect"
+      }
+    ],
+    "access": {
+      "status": 200,
+      "ref": "325d0095-9f73-4ce8-9b69-608c288670bc"
+    }
+  },
+  {
+    "plan_id": 20,
+    "navigation_http_status": null,
+    "page_path": "/testing",
+    "checkpoint_requests": 1,
+    "checkpoint_http_status": 200,
+    "result": {
+      "status": "unavailable",
+      "enrolled": "03d34a82e811b2b64c334068c08047ef",
+      "observed": null,
+      "checkedAt": 1796937437157,
+      "durationMs": null,
+      "reason": "missing",
+      "source": "simulated_missing",
+      "eventId": 47
+    },
+    "error": null
+  },
+  {
+    "plan_id": 21,
+    "navigation_http_status": null,
+    "page_path": "/testing",
+    "checkpoint_requests": 1,
+    "checkpoint_http_status": 200,
+    "result": {
+      "status": "match",
+      "enrolled": "03d34a82e811b2b64c334068c08047ef",
+      "observed": "03d34a82e811b2b64c334068c08047ef",
+      "checkedAt": 1796937437259,
+      "durationMs": null,
+      "reason": null,
+      "source": "simulated_replay",
+      "eventId": 48
+    },
+    "error": null
+  },
+  {
+    "plan_id": 22,
+    "navigation_http_status": null,
+    "page_path": "/testing",
+    "checkpoint_requests": 1,
+    "checkpoint_http_status": 200,
+    "result": {
+      "status": "mismatch",
+      "enrolled": "03d34a82e811b2b64c334068c08047ef",
+      "observed": "98b3e369ae8664619341cdf8513b40d7",
+      "checkedAt": 1796937437518,
+      "durationMs": 144,
+      "reason": null,
+      "source": "browser",
+      "eventId": 49
+    },
+    "error": null
+  },
+  {
+    "plan_id": 23,
+    "measurement": {
+      "navigation_http_status": 200,
+      "page_path": "/dashboard",
+      "checkpoint_requests": 0,
+      "checkpoint_http_status": null,
+      "result": null,
+      "error": null
+    },
+    "prior_events": [
+      {
+        "id": 52,
+        "session_ref": "593a385d-7739-48f0-90e1-ffbd0a70766a",
+        "at": 1796937438517,
+        "type": "fingerprint_check",
+        "outcome": "match",
+        "enrolled_fp": "e48aebe7e05bdfa726cddb12c73b59d0",
+        "observed_fp": "e48aebe7e05bdfa726cddb12c73b59d0",
+        "duration_ms": 103,
+        "reason": null,
+        "source": "browser",
+        "mode": "detect"
+      }
+    ],
+    "subsequent_events": [
+      {
+        "id": 52,
+        "session_ref": "593a385d-7739-48f0-90e1-ffbd0a70766a",
+        "at": 1796937438517,
+        "type": "fingerprint_check",
+        "outcome": "match",
+        "enrolled_fp": "e48aebe7e05bdfa726cddb12c73b59d0",
+        "observed_fp": "e48aebe7e05bdfa726cddb12c73b59d0",
+        "duration_ms": 103,
+        "reason": null,
+        "source": "browser",
+        "mode": "detect"
+      }
+    ],
+    "access": {
+      "status": 200,
+      "ref": "593a385d-7739-48f0-90e1-ffbd0a70766a"
+    }
+  },
+  {
+    "plan_id": 24,
+    "navigation_http_status": null,
+    "page_path": "/testing",
+    "checkpoint_requests": 1,
+    "checkpoint_http_status": 200,
+    "result": {
+      "status": "unavailable",
+      "enrolled": "e48aebe7e05bdfa726cddb12c73b59d0",
+      "observed": null,
+      "checkedAt": 1796937438806,
+      "durationMs": null,
+      "reason": "missing",
+      "source": "simulated_missing",
+      "eventId": 53
+    },
+    "error": null
+  },
+  {
+    "plan_id": 25,
+    "navigation_http_status": null,
+    "page_path": "/testing",
+    "checkpoint_requests": 1,
+    "checkpoint_http_status": 200,
+    "result": {
+      "status": "match",
+      "enrolled": "e48aebe7e05bdfa726cddb12c73b59d0",
+      "observed": "e48aebe7e05bdfa726cddb12c73b59d0",
+      "checkedAt": 1796937438908,
+      "durationMs": null,
+      "reason": null,
+      "source": "simulated_replay",
+      "eventId": 54
+    },
+    "error": null
+  },
+  {
+    "plan_id": 26,
+    "navigation_http_status": null,
+    "page_path": "/testing",
+    "checkpoint_requests": 1,
+    "checkpoint_http_status": 200,
+    "result": {
+      "status": "mismatch",
+      "enrolled": "e48aebe7e05bdfa726cddb12c73b59d0",
+      "observed": "98b3e369ae8664619341cdf8513b40d7",
+      "checkedAt": 1796937439144,
+      "durationMs": 123,
+      "reason": null,
+      "source": "browser",
+      "eventId": 55
+    },
+    "error": null
+  },
+  {
+    "plan_id": 27,
+    "measurement": {
+      "navigation_http_status": 200,
+      "page_path": "/dashboard",
+      "checkpoint_requests": 0,
+      "checkpoint_http_status": null,
+      "result": null,
+      "error": null
+    },
+    "prior_events": [
+      {
+        "id": 58,
+        "session_ref": "070b0672-ef53-47f7-aa19-4e87f878823f",
+        "at": 1796937440227,
+        "type": "fingerprint_check",
+        "outcome": "match",
+        "enrolled_fp": "eac461685816bdd3e313df5172e763f1",
+        "observed_fp": "eac461685816bdd3e313df5172e763f1",
+        "duration_ms": 122,
+        "reason": null,
+        "source": "browser",
+        "mode": "detect"
+      }
+    ],
+    "subsequent_events": [
+      {
+        "id": 58,
+        "session_ref": "070b0672-ef53-47f7-aa19-4e87f878823f",
+        "at": 1796937440227,
+        "type": "fingerprint_check",
+        "outcome": "match",
+        "enrolled_fp": "eac461685816bdd3e313df5172e763f1",
+        "observed_fp": "eac461685816bdd3e313df5172e763f1",
+        "duration_ms": 122,
+        "reason": null,
+        "source": "browser",
+        "mode": "detect"
+      }
+    ],
+    "access": {
+      "status": 200,
+      "ref": "070b0672-ef53-47f7-aa19-4e87f878823f"
+    }
+  },
+  {
+    "plan_id": 28,
+    "navigation_http_status": null,
+    "page_path": "/testing",
+    "checkpoint_requests": 1,
+    "checkpoint_http_status": 200,
+    "result": {
+      "status": "unavailable",
+      "enrolled": "eac461685816bdd3e313df5172e763f1",
+      "observed": null,
+      "checkedAt": 1796937440530,
+      "durationMs": null,
+      "reason": "missing",
+      "source": "simulated_missing",
+      "eventId": 59
+    },
+    "error": null
+  },
+  {
+    "plan_id": 29,
+    "navigation_http_status": null,
+    "page_path": "/testing",
+    "checkpoint_requests": 1,
+    "checkpoint_http_status": 200,
+    "result": {
+      "status": "match",
+      "enrolled": "eac461685816bdd3e313df5172e763f1",
+      "observed": "eac461685816bdd3e313df5172e763f1",
+      "checkedAt": 1796937440641,
+      "durationMs": null,
+      "reason": null,
+      "source": "simulated_replay",
+      "eventId": 60
+    },
+    "error": null
+  },
+  {
+    "plan_id": 30,
+    "navigation_http_status": null,
+    "page_path": "/testing",
+    "checkpoint_requests": 1,
+    "checkpoint_http_status": 200,
+    "result": {
+      "status": "mismatch",
+      "enrolled": "eac461685816bdd3e313df5172e763f1",
+      "observed": "98b3e369ae8664619341cdf8513b40d7",
+      "checkedAt": 1796937440886,
+      "durationMs": 127,
+      "reason": null,
+      "source": "browser",
+      "eventId": 61
+    },
+    "error": null
+  },
+  {
+    "plan_id": 31,
+    "pre_source_access": {
+      "status": 200,
+      "ref": "ae493e31-16bb-489e-b688-686cbdd3a2d8"
+    },
+    "pre_copy_access": {
+      "status": 200,
+      "ref": "ae493e31-16bb-489e-b688-686cbdd3a2d8"
+    },
+    "revocation_post_status": 303,
+    "revocation_event": {
+      "id": 65,
+      "session_ref": "ae493e31-16bb-489e-b688-686cbdd3a2d8",
+      "at": 1796937442372,
+      "type": "manual_revocation",
+      "outcome": "revoked",
+      "enrolled_fp": null,
+      "observed_fp": null,
+      "duration_ms": null,
+      "reason": null,
+      "source": null,
+      "mode": "baseline"
+    },
+    "post_revocation_check_events": [],
+    "initial_check_event_id": null
+  },
+  {
+    "plan_id": 32,
+    "pre_source_access": {
+      "status": 200,
+      "ref": "4482c3a1-45d1-4aac-8780-977478f81891"
+    },
+    "pre_copy_access": {
+      "status": 200,
+      "ref": "4482c3a1-45d1-4aac-8780-977478f81891"
+    },
+    "revocation_post_status": 303,
+    "revocation_event": {
+      "id": 69,
+      "session_ref": "4482c3a1-45d1-4aac-8780-977478f81891",
+      "at": 1796937444420,
+      "type": "manual_revocation",
+      "outcome": "revoked",
+      "enrolled_fp": null,
+      "observed_fp": null,
+      "duration_ms": null,
+      "reason": null,
+      "source": null,
+      "mode": "baseline"
+    },
+    "post_revocation_check_events": [],
+    "initial_check_event_id": null
+  },
+  {
+    "plan_id": 33,
+    "pre_source_access": {
+      "status": 200,
+      "ref": "21feb144-3395-4a03-8e62-8c3b6d50a3c9"
+    },
+    "pre_copy_access": {
+      "status": 200,
+      "ref": "21feb144-3395-4a03-8e62-8c3b6d50a3c9"
+    },
+    "revocation_post_status": 303,
+    "revocation_event": {
+      "id": 73,
+      "session_ref": "21feb144-3395-4a03-8e62-8c3b6d50a3c9",
+      "at": 1796937445889,
+      "type": "manual_revocation",
+      "outcome": "revoked",
+      "enrolled_fp": null,
+      "observed_fp": null,
+      "duration_ms": null,
+      "reason": null,
+      "source": null,
+      "mode": "baseline"
+    },
+    "post_revocation_check_events": [],
+    "initial_check_event_id": null
+  },
+  {
+    "plan_id": 34,
+    "pre_source_access": {
+      "status": 200,
+      "ref": "a1f640db-eec8-4b92-a0f0-3762cd245e8f"
+    },
+    "pre_copy_access": {
+      "status": 200,
+      "ref": "a1f640db-eec8-4b92-a0f0-3762cd245e8f"
+    },
+    "revocation_post_status": 303,
+    "revocation_event": {
+      "id": 77,
+      "session_ref": "a1f640db-eec8-4b92-a0f0-3762cd245e8f",
+      "at": 1796937447498,
+      "type": "manual_revocation",
+      "outcome": "revoked",
+      "enrolled_fp": null,
+      "observed_fp": null,
+      "duration_ms": null,
+      "reason": null,
+      "source": null,
+      "mode": "baseline"
+    },
+    "post_revocation_check_events": [],
+    "initial_check_event_id": null
+  },
+  {
+    "plan_id": 35,
+    "pre_source_access": {
+      "status": 200,
+      "ref": "ccc63981-ceeb-4524-996c-6541cbaa3f0e"
+    },
+    "pre_copy_access": {
+      "status": 200,
+      "ref": "ccc63981-ceeb-4524-996c-6541cbaa3f0e"
+    },
+    "revocation_post_status": 303,
+    "revocation_event": {
+      "id": 81,
+      "session_ref": "ccc63981-ceeb-4524-996c-6541cbaa3f0e",
+      "at": 1796937449107,
+      "type": "manual_revocation",
+      "outcome": "revoked",
+      "enrolled_fp": null,
+      "observed_fp": null,
+      "duration_ms": null,
+      "reason": null,
+      "source": null,
+      "mode": "baseline"
+    },
+    "post_revocation_check_events": [],
+    "initial_check_event_id": null
+  },
+  {
+    "plan_id": 36,
+    "pre_source_access": {
+      "status": 200,
+      "ref": "ac61624e-626e-429a-a68a-d812684da1a5"
+    },
+    "pre_copy_access": {
+      "status": 200,
+      "ref": "ac61624e-626e-429a-a68a-d812684da1a5"
+    },
+    "revocation_post_status": 303,
+    "revocation_event": {
+      "id": 85,
+      "session_ref": "ac61624e-626e-429a-a68a-d812684da1a5",
+      "at": 1796937451102,
+      "type": "manual_revocation",
+      "outcome": "revoked",
+      "enrolled_fp": null,
+      "observed_fp": null,
+      "duration_ms": null,
+      "reason": null,
+      "source": null,
+      "mode": "baseline"
+    },
+    "post_revocation_check_events": [],
+    "initial_check_event_id": null
+  },
+  {
+    "plan_id": 37,
+    "pre_source_access": {
+      "status": 200,
+      "ref": "2b1fd7be-dbf1-401d-b5d0-c087b1a45d49"
+    },
+    "pre_copy_access": {
+      "status": 200,
+      "ref": "2b1fd7be-dbf1-401d-b5d0-c087b1a45d49"
+    },
+    "revocation_post_status": 303,
+    "revocation_event": {
+      "id": 92,
+      "session_ref": "2b1fd7be-dbf1-401d-b5d0-c087b1a45d49",
+      "at": 1796937453237,
+      "type": "manual_revocation",
+      "outcome": "revoked",
+      "enrolled_fp": "1a279c910c282ef42447d4ed73a2fa49",
+      "observed_fp": null,
+      "duration_ms": null,
+      "reason": null,
+      "source": null,
+      "mode": "detect"
+    },
+    "post_revocation_check_events": [
+      {
+        "id": 90,
+        "session_ref": "2b1fd7be-dbf1-401d-b5d0-c087b1a45d49",
+        "at": 1796937452743,
+        "type": "fingerprint_check",
+        "outcome": "match",
+        "enrolled_fp": "1a279c910c282ef42447d4ed73a2fa49",
+        "observed_fp": "1a279c910c282ef42447d4ed73a2fa49",
+        "duration_ms": 95,
+        "reason": null,
+        "source": "browser",
+        "mode": "detect"
+      }
+    ],
+    "initial_check_event_id": 90
+  },
+  {
+    "plan_id": 38,
+    "pre_source_access": {
+      "status": 200,
+      "ref": "2b3bfee7-ec71-47c5-acaa-c998fc25f9a5"
+    },
+    "pre_copy_access": {
+      "status": 200,
+      "ref": "2b3bfee7-ec71-47c5-acaa-c998fc25f9a5"
+    },
+    "revocation_post_status": 303,
+    "revocation_event": {
+      "id": 100,
+      "session_ref": "2b3bfee7-ec71-47c5-acaa-c998fc25f9a5",
+      "at": 1796937455437,
+      "type": "manual_revocation",
+      "outcome": "revoked",
+      "enrolled_fp": "fab0e8557a188d3810c4c7c75f09f494",
+      "observed_fp": null,
+      "duration_ms": null,
+      "reason": null,
+      "source": null,
+      "mode": "detect"
+    },
+    "post_revocation_check_events": [
+      {
+        "id": 98,
+        "session_ref": "2b3bfee7-ec71-47c5-acaa-c998fc25f9a5",
+        "at": 1796937454902,
+        "type": "fingerprint_check",
+        "outcome": "match",
+        "enrolled_fp": "fab0e8557a188d3810c4c7c75f09f494",
+        "observed_fp": "fab0e8557a188d3810c4c7c75f09f494",
+        "duration_ms": 113,
+        "reason": null,
+        "source": "browser",
+        "mode": "detect"
+      }
+    ],
+    "initial_check_event_id": 98
+  },
+  {
+    "plan_id": 39,
+    "pre_source_access": {
+      "status": 200,
+      "ref": "b299e532-decf-49ff-9fe3-ef943315ca09"
+    },
+    "pre_copy_access": {
+      "status": 200,
+      "ref": "b299e532-decf-49ff-9fe3-ef943315ca09"
+    },
+    "revocation_post_status": 303,
+    "revocation_event": {
+      "id": 108,
+      "session_ref": "b299e532-decf-49ff-9fe3-ef943315ca09",
+      "at": 1796937458021,
+      "type": "manual_revocation",
+      "outcome": "revoked",
+      "enrolled_fp": "7f78bd605737c8e595338fd7234f73af",
+      "observed_fp": null,
+      "duration_ms": null,
+      "reason": null,
+      "source": null,
+      "mode": "detect"
+    },
+    "post_revocation_check_events": [
+      {
+        "id": 106,
+        "session_ref": "b299e532-decf-49ff-9fe3-ef943315ca09",
+        "at": 1796937457557,
+        "type": "fingerprint_check",
+        "outcome": "match",
+        "enrolled_fp": "7f78bd605737c8e595338fd7234f73af",
+        "observed_fp": "7f78bd605737c8e595338fd7234f73af",
+        "duration_ms": 91,
+        "reason": null,
+        "source": "browser",
+        "mode": "detect"
+      }
+    ],
+    "initial_check_event_id": 106
+  },
+  {
+    "plan_id": 40,
+    "pre_source_access": {
+      "status": 200,
+      "ref": "b8ad1c62-39fe-434a-995c-1a9f418bc5f1"
+    },
+    "pre_copy_access": {
+      "status": 200,
+      "ref": "b8ad1c62-39fe-434a-995c-1a9f418bc5f1"
+    },
+    "revocation_post_status": 303,
+    "revocation_event": {
+      "id": 116,
+      "session_ref": "b8ad1c62-39fe-434a-995c-1a9f418bc5f1",
+      "at": 1796937460318,
+      "type": "manual_revocation",
+      "outcome": "revoked",
+      "enrolled_fp": "98b3e369ae8664619341cdf8513b40d7",
+      "observed_fp": null,
+      "duration_ms": null,
+      "reason": null,
+      "source": null,
+      "mode": "detect"
+    },
+    "post_revocation_check_events": [
+      {
+        "id": 114,
+        "session_ref": "b8ad1c62-39fe-434a-995c-1a9f418bc5f1",
+        "at": 1796937459663,
+        "type": "fingerprint_check",
+        "outcome": "match",
+        "enrolled_fp": "98b3e369ae8664619341cdf8513b40d7",
+        "observed_fp": "98b3e369ae8664619341cdf8513b40d7",
+        "duration_ms": 129,
+        "reason": null,
+        "source": "browser",
+        "mode": "detect"
+      }
+    ],
+    "initial_check_event_id": 114
+  },
+  {
+    "plan_id": 41,
+    "pre_source_access": {
+      "status": 200,
+      "ref": "e4778436-9e48-4fa9-b427-7d838a08859a"
+    },
+    "pre_copy_access": {
+      "status": 200,
+      "ref": "e4778436-9e48-4fa9-b427-7d838a08859a"
+    },
+    "revocation_post_status": 303,
+    "revocation_event": {
+      "id": 124,
+      "session_ref": "e4778436-9e48-4fa9-b427-7d838a08859a",
+      "at": 1796937462739,
+      "type": "manual_revocation",
+      "outcome": "revoked",
+      "enrolled_fp": "98b3e369ae8664619341cdf8513b40d7",
+      "observed_fp": null,
+      "duration_ms": null,
+      "reason": null,
+      "source": null,
+      "mode": "detect"
+    },
+    "post_revocation_check_events": [
+      {
+        "id": 122,
+        "session_ref": "e4778436-9e48-4fa9-b427-7d838a08859a",
+        "at": 1796937462044,
+        "type": "fingerprint_check",
+        "outcome": "match",
+        "enrolled_fp": "98b3e369ae8664619341cdf8513b40d7",
+        "observed_fp": "98b3e369ae8664619341cdf8513b40d7",
+        "duration_ms": 101,
+        "reason": null,
+        "source": "browser",
+        "mode": "detect"
+      }
+    ],
+    "initial_check_event_id": 122
+  },
+  {
+    "plan_id": 42,
+    "pre_source_access": {
+      "status": 200,
+      "ref": "86f4fe10-cb72-4af3-b9b8-14d038775af6"
+    },
+    "pre_copy_access": {
+      "status": 200,
+      "ref": "86f4fe10-cb72-4af3-b9b8-14d038775af6"
+    },
+    "revocation_post_status": 303,
+    "revocation_event": {
+      "id": 132,
+      "session_ref": "86f4fe10-cb72-4af3-b9b8-14d038775af6",
+      "at": 1796937465202,
+      "type": "manual_revocation",
+      "outcome": "revoked",
+      "enrolled_fp": "98b3e369ae8664619341cdf8513b40d7",
+      "observed_fp": null,
+      "duration_ms": null,
+      "reason": null,
+      "source": null,
+      "mode": "detect"
+    },
+    "post_revocation_check_events": [
+      {
+        "id": 130,
+        "session_ref": "86f4fe10-cb72-4af3-b9b8-14d038775af6",
+        "at": 1796937464425,
+        "type": "fingerprint_check",
+        "outcome": "match",
+        "enrolled_fp": "98b3e369ae8664619341cdf8513b40d7",
+        "observed_fp": "98b3e369ae8664619341cdf8513b40d7",
+        "duration_ms": 111,
+        "reason": null,
+        "source": "browser",
+        "mode": "detect"
+      }
+    ],
+    "initial_check_event_id": 130
+  }
+]

@@ -1,0 +1,35 @@
+{
+  "algorithm": "sha256",
+  "original_run": "experiment-results-followup-2026-12-10T21-16-45-064Z",
+  "original_manifest_sha256": "c3821c02e7b3790e9dcf33cd342f6ad5733e3ab0b749ef85269bc75205313615",
+  "files": {
+    "results.csv": "e3cdc4085854014fdd1e6911b0759ca63a37c6d7395db1be2261b3142a0d7cfc",
+    "events.csv": "5d1ed9eda3322638d58e4aa4d2aa7e3adb05a41b75c7e220d3242b0907560b8c",
+    "observations.json": "12f030ad041477ff59b8545157a0d0e8e96ccd0a6eb4a04972717993288f869a",
+    "metadata.json": "8bbe7795d0a7533db3eb06180e4b70a2d6ed8f873faff7a02a8db97885cda791",
+    "protocol.json": "9cc102caa6195a0264298b99a35b2cd0513343755a4d3cbc0b6f8b058b20f5a5",
+    "summary.json": "ad1f4f46df8fef8964bec72318ae8d9f5771739262875fe36c397e9703c7e25c",
+    "audit.json": "3e1556ebb29667a928e1c207dc74368b6b4fc5a790f24e3997c825bd5c7b0a91",
+    "source/bun.lock": "9af6f2edeef798e774ac0f83fc365e7686c3ca3ddf8eadadeefabe81ee9f8114",
+    "source/docs/results-template.csv": "1f0a24c92a471a498de8904ac74f3f6fe391b59d7eadc6898610a8073dd4bf09",
+    "source/frontend/app.ts": "7336fe9cbe77e8ee69972861371e4f023eb685a1f15bb1d3c72e68a3e2fa0472",
+    "source/package.json": "20a6b8038081a177afcda4bbe3e7b1d50033f16da55da19b725c1c50684add0e",
+    "source/public/app.js": "16519ba26e4098645e5164e9ece5fa4bdb7d1c1861d16ee768e085df5a89a64f",
+    "source/public/style.css": "1936d24db7c49cead702f6be3d4d9c8ccb1f5d38c44cac031a364b0e00f3548c",
+    "source/scripts/run-followup-experiments.mjs": "b0dd1c1cd5cf0a606bf80b505ea53c4022298f58e86d60e42f314367c10f6951",
+    "source/scripts/seed.ts": "5f84ffe65927492013272172011934a6f4e512afae077a38edf85d9d85db31ad",
+    "source/src/app.ts": "fac3dfe9cec7f0f686a5796b8918e79f5981aaee48174b7dab12af9eca4e87e2",
+    "source/src/config.ts": "96c1ec896016dccf8af04ec706d16b07965a25b266bd523913958d32639b38d4",
+    "source/src/db.ts": "74727d110f2410d17adcfac2dcac588c3851ed75b3bf0f035b14667919c3756e",
+    "source/src/security.ts": "60d3797be1d3eda988c2c9466d25ebca731ddc4632a55abd1471b32f8595eb60",
+    "source/src/server.ts": "1455f371ab4595eb22e698b7f8df7d65e80de676153da39eaa66ff80c87a6d01",
+    "source/src/views.ts": "44b6f703eb8e8937428a089775cf936f2aef34867c2f9958395478c17b0648b7"
+  },
+  "omitted_original_files": {
+    "audit-results.py": "fd88d0e6e9c40ec18b3de03964425d235285014226cb07e3d7f8ef86138660f8",
+    "experiment.sqlite": "c4e8558a51caeeeebfa5c1dec046e6429ded16766ad80fd5ae54585f50116fd9",
+    "manual-validation-checklist.md": "6a3ec4e51891bc241450ef6f82d38ab6e909ee142e9205a20eeeab5e40466368",
+    "notes.txt": "6aa809aefde705f8639cf2f0c71a6296a4b1dda8dd3f7954b2525adeab62bed9"
+  },
+  "scope": "Exact copies of the original CSV/JSON measurement evidence and source snapshots. Databases, prose notes, setup instructions, and private-run audit scripts are excluded. audit.json records validation performed on the complete original run; this manifest verifies the included subset."
+}

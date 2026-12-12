@@ -1,0 +1,8 @@
+{
+  "compilerOptions": {
+    "target": "ESNext", "module": "ESNext", "moduleResolution": "Bundler",
+    "strict": true, "noEmit": true, "types": ["bun"],
+    "lib": ["ESNext", "DOM", "DOM.Iterable"], "skipLibCheck": true
+  },
+  "include": ["src/**/*.ts", "scripts/**/*.ts", "frontend/**/*.ts", "tests/**/*.ts"]
+}
